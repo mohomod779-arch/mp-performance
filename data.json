@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01T15:14:00Z",
- "content_hash": "12c86f9306a901efbbf750b62e5149e91797d5ef63026df76f19066f69f2226e",
+ "generated_at": "2026-12-01T15:44:00Z",
+ "content_hash": "2a1d8abc033b628559b548d1930186a2592d099239703f9db58f234e84cc0209",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -25,7 +25,7 @@
     "dd_now": 1228.5,
     "loss_streak_now": 3,
     "loss_streak_max": 6,
-    "open_pl": -3.36,
+    "open_pl": 88.83,
     "open_count": 1,
     "first_trade": "2026-09-14"
    },
@@ -1501,7 +1501,7 @@
      "symbol": "XAUUSDp",
      "dir": "SHORT",
      "opened": "2026-12-01 15:10",
-     "pl": -3.36
+     "pl": 88.83
     }
    ]
   },
@@ -1511,19 +1511,19 @@
    "market": "XAUUSD / NAS100 / FX",
    "desc": "مناطق دعم ومقاومة جديدة على فريم 15 دقيقة",
    "stats": {
-    "net_pl": 1901.06,
-    "trades": 51,
-    "wins": 20,
+    "net_pl": 2340.36,
+    "trades": 52,
+    "wins": 21,
     "losses": 31,
-    "win_rate": 39.2,
-    "profit_factor": 1.24,
-    "avg_win": 493.52,
+    "win_rate": 40.4,
+    "profit_factor": 1.29,
+    "avg_win": 490.94,
     "avg_loss": -257.08,
     "best": 1631.84,
     "worst": -577.5,
     "max_dd": 2856.97,
-    "dd_now": 2802.47,
-    "loss_streak_now": 4,
+    "dd_now": 2363.17,
+    "loss_streak_now": 0,
     "loss_streak_max": 7,
     "open_pl": 0,
     "open_count": 0,
@@ -1547,6 +1547,12 @@
      "pl": -1343.61,
      "trades": 22,
      "wins": 7
+    },
+    {
+     "month": "2026-12",
+     "pl": 439.3,
+     "trades": 1,
+     "wins": 1
     }
    ],
    "curve": [
@@ -1855,9 +1861,23 @@
      "date": "2026-11-29",
      "pl": -374.14,
      "cum": 1901.06
+    },
+    {
+     "i": 52,
+     "date": "2026-12-01",
+     "pl": 439.3,
+     "cum": 2340.36
     }
    ],
    "trades": [
+    {
+     "ticket": 246295963,
+     "symbol": "NAS100",
+     "dir": "LONG",
+     "opened": "2026-12-01 15:20",
+     "closed": "2026-12-01 15:31",
+     "pl": 439.3
+    },
     {
      "ticket": 244347188,
      "symbol": "NAS100",
