@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-03T15:44:00Z",
- "content_hash": "799babc4bc8490db0eedeedcf8cb4869f5f47ef13d2111eaeba32acbfdd1104d",
+ "generated_at": "2026-12-03T16:14:00Z",
+ "content_hash": "6ac13a83ed04df876d4d9b4871610c4865aee884100ef1175e6a63e682067f00",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -25,8 +25,8 @@
     "dd_now": 853.59,
     "loss_streak_now": 0,
     "loss_streak_max": 6,
-    "open_pl": 0,
-    "open_count": 0,
+    "open_pl": -54.32,
+    "open_count": 1,
     "first_trade": "2026-09-14"
    },
    "monthly": [
@@ -1543,7 +1543,15 @@
      "pl": 539.24
     }
    ],
-   "open_trades": []
+   "open_trades": [
+    {
+     "ticket": 247808564,
+     "symbol": "XAUUSDp",
+     "dir": "LONG",
+     "opened": "2026-12-03 16:10",
+     "pl": -54.32
+    }
+   ]
   },
   {
    "key": "S9",
@@ -2547,7 +2555,7 @@
     "dd_now": 1010.84,
     "loss_streak_now": 2,
     "loss_streak_max": 9,
-    "open_pl": 125.16,
+    "open_pl": 307.86,
     "open_count": 1,
     "first_trade": "2026-11-03"
    },
@@ -2869,7 +2877,7 @@
      "symbol": "NAS100",
      "dir": "LONG",
      "opened": "2026-12-03 14:40",
-     "pl": 125.16
+     "pl": 307.86
     }
    ]
   },
