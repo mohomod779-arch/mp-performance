@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T05:14:00Z",
- "content_hash": "3853773ed0f0a12538321c0a5edc36733988ecec159b9904d3d8c43fc6325fe5",
+ "generated_at": "2026-12-04T05:44:00Z",
+ "content_hash": "95b1e985b20b0c4bb845dedecea897dffe87828ab983cf46eb18e9aa24b208f0",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -2899,22 +2899,22 @@
    "market": "XAUUSD",
    "desc": "ذهب، صفقة ليلية",
    "stats": {
-    "net_pl": -113.0,
-    "trades": 17,
+    "net_pl": -487.55,
+    "trades": 18,
     "wins": 8,
-    "losses": 9,
-    "win_rate": 47.1,
-    "profit_factor": 0.95,
+    "losses": 10,
+    "win_rate": 44.4,
+    "profit_factor": 0.8,
     "avg_win": 244.99,
-    "avg_loss": -230.32,
+    "avg_loss": -244.74,
     "best": 815.75,
     "worst": -414.45,
     "max_dd": 1193.3,
-    "dd_now": 113.0,
-    "loss_streak_now": 0,
+    "dd_now": 487.55,
+    "loss_streak_now": 1,
     "loss_streak_max": 3,
-    "open_pl": -358.4,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-05"
    },
    "monthly": [
@@ -2926,8 +2926,8 @@
     },
     {
      "month": "2026-12",
-     "pl": 704.45,
-     "trades": 3,
+     "pl": 329.9,
+     "trades": 4,
      "wins": 3
     }
    ],
@@ -3033,9 +3033,23 @@
      "date": "2026-12-03",
      "pl": 460.6,
      "cum": -113.0
+    },
+    {
+     "i": 18,
+     "date": "2026-12-04",
+     "pl": -374.55,
+     "cum": -487.55
     }
    ],
    "trades": [
+    {
+     "ticket": 248095883,
+     "symbol": "XAUUSDp",
+     "dir": "LONG",
+     "opened": "2026-12-03 21:00",
+     "closed": "2026-12-04 05:17",
+     "pl": -374.55
+    },
     {
      "ticket": 246965215,
      "symbol": "XAUUSDp",
@@ -3173,15 +3187,7 @@
      "pl": -330.35
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 248095883,
-     "symbol": "XAUUSDp",
-     "dir": "LONG",
-     "opened": "2026-12-03 21:00",
-     "pl": -358.4
-    }
-   ]
+   "open_trades": []
   }
  ]
 }
