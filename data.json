@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-04T11:44:01Z",
- "content_hash": "e57386ba74cdf403d0bfd9f1aac2f5ce5518352ef88ae42bfed3846fcbbce0ed",
+ "generated_at": "2026-12-04T15:14:01Z",
+ "content_hash": "1ec25305d140224e814d1611b7d7919c91da6aa46ed6ce0de583ee0f713f42e8",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -25,8 +25,8 @@
     "dd_now": 359.29,
     "loss_streak_now": 0,
     "loss_streak_max": 6,
-    "open_pl": 0,
-    "open_count": 0,
+    "open_pl": 118.66,
+    "open_count": 1,
     "first_trade": "2026-09-14"
    },
    "monthly": [
@@ -1585,7 +1585,15 @@
      "pl": 539.24
     }
    ],
-   "open_trades": []
+   "open_trades": [
+    {
+     "ticket": 248911701,
+     "symbol": "XAUUSDp",
+     "dir": "SHORT",
+     "opened": "2026-12-04 14:50",
+     "pl": 118.66
+    }
+   ]
   },
   {
    "key": "S9",
@@ -2589,19 +2597,19 @@
    "market": "NAS100",
    "desc": "كسر نطاق ما قبل افتتاح نيويورك",
    "stats": {
-    "net_pl": 3545.8,
-    "trades": 22,
+    "net_pl": 3448.85,
+    "trades": 23,
     "wins": 5,
-    "losses": 17,
-    "win_rate": 22.7,
-    "profit_factor": 3.0,
+    "losses": 18,
+    "win_rate": 21.7,
+    "profit_factor": 2.84,
     "avg_win": 1063.97,
-    "avg_loss": -104.36,
+    "avg_loss": -103.94,
     "best": 3638.04,
     "worst": -245.43,
     "max_dd": 1010.84,
-    "dd_now": 715.02,
-    "loss_streak_now": 0,
+    "dd_now": 811.97,
+    "loss_streak_now": 1,
     "loss_streak_max": 9,
     "open_pl": 0,
     "open_count": 0,
@@ -2616,8 +2624,8 @@
     },
     {
      "month": "2026-12",
-     "pl": 97.65,
-     "trades": 3,
+     "pl": 0.7,
+     "trades": 4,
      "wins": 1
     }
    ],
@@ -2753,9 +2761,23 @@
      "date": "2026-12-03",
      "pl": 295.82,
      "cum": 3545.8
+    },
+    {
+     "i": 23,
+     "date": "2026-12-04",
+     "pl": -96.95,
+     "cum": 3448.85
     }
    ],
    "trades": [
+    {
+     "ticket": 248910786,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-12-04 14:50",
+     "closed": "2026-12-04 14:52",
+     "pl": -96.95
+    },
     {
      "ticket": 247689816,
      "symbol": "NAS100",
