@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T20:44:00Z",
- "content_hash": "d0f4cf426bb7fcf998415e3c4d8907452ecf5e1ce0eea11f964e84665bf5c0b8",
+ "generated_at": "2026-12-07T21:14:00Z",
+ "content_hash": "59ab686fbd98a66204058affc6d3b6b0436c6c0905111f1b8fb681e992004d08",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -2461,13 +2461,13 @@
    "market": "NAS100",
    "desc": "ناسداك، صفقات يومية قليلة",
    "stats": {
-    "net_pl": 2879.4,
-    "trades": 10,
-    "wins": 9,
+    "net_pl": 3044.2,
+    "trades": 11,
+    "wins": 10,
     "losses": 1,
-    "win_rate": 90.0,
-    "profit_factor": 14.81,
-    "avg_win": 343.09,
+    "win_rate": 90.9,
+    "profit_factor": 15.61,
+    "avg_win": 325.26,
     "avg_loss": -208.43,
     "best": 514.8,
     "worst": -208.43,
@@ -2475,8 +2475,8 @@
     "dd_now": 0.0,
     "loss_streak_now": 0,
     "loss_streak_max": 1,
-    "open_pl": 196.8,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-10-22"
    },
    "monthly": [
@@ -2491,6 +2491,12 @@
      "pl": 1597.72,
      "trades": 6,
      "wins": 5
+    },
+    {
+     "month": "2026-12",
+     "pl": 164.8,
+     "trades": 1,
+     "wins": 1
     }
    ],
    "curve": [
@@ -2553,9 +2559,23 @@
      "date": "2026-11-30",
      "pl": 464.45,
      "cum": 2879.4
+    },
+    {
+     "i": 11,
+     "date": "2026-12-07",
+     "pl": 164.8,
+     "cum": 3044.2
     }
    ],
    "trades": [
+    {
+     "ticket": 250549244,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-12-07 15:45",
+     "closed": "2026-12-07 21:05",
+     "pl": 164.8
+    },
     {
      "ticket": 245590008,
      "symbol": "NAS100",
@@ -2637,15 +2657,7 @@
      "pl": 451.0
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 250549244,
-     "symbol": "NAS100",
-     "dir": "SHORT",
-     "opened": "2026-12-07 15:45",
-     "pl": 196.8
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S11",
@@ -3047,8 +3059,8 @@
     "dd_now": 600.05,
     "loss_streak_now": 2,
     "loss_streak_max": 3,
-    "open_pl": 0,
-    "open_count": 0,
+    "open_pl": -11.65,
+    "open_count": 1,
     "first_trade": "2026-11-05"
    },
    "monthly": [
@@ -3335,7 +3347,15 @@
      "pl": -330.35
     }
    ],
-   "open_trades": []
+   "open_trades": [
+    {
+     "ticket": 250738038,
+     "symbol": "XAUUSDp",
+     "dir": "LONG",
+     "opened": "2026-12-07 21:00",
+     "pl": -11.65
+    }
+   ]
   }
  ]
 }
