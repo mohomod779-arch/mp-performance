@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-08T14:14:00Z",
- "content_hash": "67b2ffe6fb98eba6c023cdeb2246997be6aaaf0cad762d66aa855f857e8ea5e9",
+ "generated_at": "2026-12-08T14:44:00Z",
+ "content_hash": "a2179cf662e810039b1907d54af7744a9ce9899eb5ebc5834635d4eaddee8c6c",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -11,22 +11,22 @@
    "market": "XAUUSD",
    "desc": "ذهب، جلستا لندن ونيويورك",
    "stats": {
-    "net_pl": 5056.57,
-    "trades": 112,
-    "wins": 48,
+    "net_pl": 5571.46,
+    "trades": 113,
+    "wins": 49,
     "losses": 64,
-    "win_rate": 42.9,
-    "profit_factor": 1.34,
-    "avg_win": 415.86,
+    "win_rate": 43.4,
+    "profit_factor": 1.37,
+    "avg_win": 417.88,
     "avg_loss": -232.88,
     "best": 822.0,
     "worst": -309.4,
     "max_dd": 1499.71,
-    "dd_now": 515.6,
+    "dd_now": 0.71,
     "loss_streak_now": 0,
     "loss_streak_max": 6,
-    "open_pl": 63.99,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-09-14"
    },
    "monthly": [
@@ -50,9 +50,9 @@
     },
     {
      "month": "2026-12",
-     "pl": 712.9,
-     "trades": 9,
-     "wins": 5
+     "pl": 1227.79,
+     "trades": 10,
+     "wins": 6
     }
    ],
    "curve": [
@@ -727,9 +727,23 @@
      "date": "2026-12-07",
      "pl": 194.94,
      "cum": 5056.57
+    },
+    {
+     "i": 113,
+     "date": "2026-12-08",
+     "pl": 514.89,
+     "cum": 5571.46
     }
    ],
    "trades": [
+    {
+     "ticket": 251228634,
+     "symbol": "XAUUSDp",
+     "dir": "LONG",
+     "opened": "2026-12-08 13:55",
+     "closed": "2026-12-08 14:36",
+     "pl": 514.89
+    },
     {
      "ticket": 250407621,
      "symbol": "XAUUSDp",
@@ -1627,15 +1641,7 @@
      "pl": 539.24
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 251228634,
-     "symbol": "XAUUSDp",
-     "dir": "LONG",
-     "opened": "2026-12-08 13:55",
-     "pl": 63.99
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S9",
@@ -2687,8 +2693,8 @@
     "dd_now": 909.62,
     "loss_streak_now": 2,
     "loss_streak_max": 9,
-    "open_pl": 0,
-    "open_count": 0,
+    "open_pl": 20.01,
+    "open_count": 1,
     "first_trade": "2026-11-03"
    },
    "monthly": [
@@ -3045,7 +3051,15 @@
      "pl": -245.43
     }
    ],
-   "open_trades": []
+   "open_trades": [
+    {
+     "ticket": 251274322,
+     "symbol": "NAS100",
+     "dir": "LONG",
+     "opened": "2026-12-08 14:40",
+     "pl": 20.01
+    }
+   ]
   },
   {
    "key": "S12G",
@@ -3053,22 +3067,22 @@
    "market": "XAUUSD",
    "desc": "ذهب، صفقة ليلية",
    "stats": {
-    "net_pl": -600.05,
-    "trades": 19,
-    "wins": 8,
+    "net_pl": -575.1,
+    "trades": 20,
+    "wins": 9,
     "losses": 11,
-    "win_rate": 42.1,
-    "profit_factor": 0.77,
-    "avg_win": 244.99,
+    "win_rate": 45.0,
+    "profit_factor": 0.78,
+    "avg_win": 220.54,
     "avg_loss": -232.72,
     "best": 815.75,
     "worst": -414.45,
     "max_dd": 1193.3,
-    "dd_now": 600.05,
-    "loss_streak_now": 2,
+    "dd_now": 575.1,
+    "loss_streak_now": 0,
     "loss_streak_max": 3,
-    "open_pl": -35.35,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-05"
    },
    "monthly": [
@@ -3080,9 +3094,9 @@
     },
     {
      "month": "2026-12",
-     "pl": 217.4,
-     "trades": 5,
-     "wins": 3
+     "pl": 242.35,
+     "trades": 6,
+     "wins": 4
     }
    ],
    "curve": [
@@ -3199,9 +3213,23 @@
      "date": "2026-12-07",
      "pl": -112.5,
      "cum": -600.05
+    },
+    {
+     "i": 20,
+     "date": "2026-12-08",
+     "pl": 24.95,
+     "cum": -575.1
     }
    ],
    "trades": [
+    {
+     "ticket": 250738038,
+     "symbol": "XAUUSDp",
+     "dir": "LONG",
+     "opened": "2026-12-07 21:00",
+     "closed": "2026-12-08 14:30",
+     "pl": 24.95
+    },
     {
      "ticket": 249300771,
      "symbol": "XAUUSDp",
@@ -3355,15 +3383,7 @@
      "pl": -330.35
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 250738038,
-     "symbol": "XAUUSDp",
-     "dir": "LONG",
-     "opened": "2026-12-07 21:00",
-     "pl": -35.35
-    }
-   ]
+   "open_trades": []
   }
  ]
 }
