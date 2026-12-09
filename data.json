@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T20:14:00Z",
- "content_hash": "c02d3d3033b475cc3a980ee2fc117763cc1433bae5b90191f27f474530276cb9",
+ "generated_at": "2026-12-09T20:44:00Z",
+ "content_hash": "fc82a3f658c9883a8bb53b49c050fa55c3da1215f5c1d0e087911ec3168706fb",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -1691,22 +1691,22 @@
    "market": "XAUUSD / NAS100 / FX",
    "desc": "مناطق دعم ومقاومة جديدة على فريم 15 دقيقة",
    "stats": {
-    "net_pl": 1476.5,
-    "trades": 56,
+    "net_pl": 1264.55,
+    "trades": 57,
     "wins": 21,
-    "losses": 35,
-    "win_rate": 37.5,
-    "profit_factor": 1.17,
+    "losses": 36,
+    "win_rate": 36.8,
+    "profit_factor": 1.14,
     "avg_win": 490.94,
-    "avg_loss": -252.38,
+    "avg_loss": -251.26,
     "best": 1631.84,
     "worst": -577.5,
-    "max_dd": 3227.03,
-    "dd_now": 3227.03,
-    "loss_streak_now": 4,
+    "max_dd": 3438.98,
+    "dd_now": 3438.98,
+    "loss_streak_now": 5,
     "loss_streak_max": 7,
-    "open_pl": 195.75,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-09-24"
    },
    "monthly": [
@@ -1730,8 +1730,8 @@
     },
     {
      "month": "2026-12",
-     "pl": -424.56,
-     "trades": 5,
+     "pl": -636.51,
+     "trades": 6,
      "wins": 1
     }
    ],
@@ -2071,9 +2071,23 @@
      "date": "2026-12-09",
      "pl": -277.75,
      "cum": 1476.5
+    },
+    {
+     "i": 57,
+     "date": "2026-12-09",
+     "pl": -211.95,
+     "cum": 1264.55
     }
    ],
    "trades": [
+    {
+     "ticket": 252387909,
+     "symbol": "NAS100",
+     "dir": "LONG",
+     "opened": "2026-12-09 19:35",
+     "closed": "2026-12-09 20:21",
+     "pl": -211.95
+    },
     {
      "ticket": 251848195,
      "symbol": "USDJPYp",
@@ -2523,15 +2537,7 @@
      "pl": 523.55
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 252387909,
-     "symbol": "NAS100",
-     "dir": "LONG",
-     "opened": "2026-12-09 19:35",
-     "pl": 195.75
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "I3",
