@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-09T22:14:00Z",
- "content_hash": "390a8d48642e3bbe8e3fd403a853924f2f2a395ce85dd83a15b322cb58eb35d5",
+ "generated_at": "2026-12-09T23:08:12Z",
+ "content_hash": "145ccff7891f2cd89ad5d26455be2cc17d17398e3c8a90185e5c9c024af17e5b",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -3185,7 +3185,7 @@
     "dd_now": 454.05,
     "loss_streak_now": 0,
     "loss_streak_max": 3,
-    "open_pl": -79.7,
+    "open_pl": -145.35,
     "open_count": 1,
     "first_trade": "2026-11-05"
    },
@@ -3507,7 +3507,269 @@
      "symbol": "XAUUSDp",
      "dir": "LONG",
      "opened": "2026-12-09 21:00",
-     "pl": -79.7
+     "pl": -145.35
+    }
+   ]
+  },
+  {
+   "key": "S13",
+   "label": "S13 - Sentinel (demo only)",
+   "market": "NAS100 / EURUSD / USDJPY",
+   "desc": "الحارس: ناسداك ويورو وين، ديمو فقط",
+   "stats": {
+    "net_pl": 590.31,
+    "trades": 15,
+    "wins": 7,
+    "losses": 8,
+    "win_rate": 46.7,
+    "profit_factor": 1.3,
+    "avg_win": 365.74,
+    "avg_loss": -246.23,
+    "best": 372.57,
+    "worst": -259.2,
+    "max_dd": 850.95,
+    "dd_now": 506.04,
+    "loss_streak_now": 2,
+    "loss_streak_max": 3,
+    "open_pl": 106.8,
+    "open_count": 1,
+    "first_trade": "2026-11-16"
+   },
+   "monthly": [
+    {
+     "month": "2026-11",
+     "pl": -367.75,
+     "trades": 9,
+     "wins": 3
+    },
+    {
+     "month": "2026-12",
+     "pl": 958.06,
+     "trades": 6,
+     "wins": 4
+    }
+   ],
+   "curve": [
+    {
+     "i": 1,
+     "date": "2026-11-16",
+     "pl": -244.48,
+     "cum": -244.48
+    },
+    {
+     "i": 2,
+     "date": "2026-11-17",
+     "pl": 366.4,
+     "cum": 121.92
+    },
+    {
+     "i": 3,
+     "date": "2026-11-19",
+     "pl": -249.61,
+     "cum": -127.69
+    },
+    {
+     "i": 4,
+     "date": "2026-11-20",
+     "pl": -250.22,
+     "cum": -377.91
+    },
+    {
+     "i": 5,
+     "date": "2026-11-23",
+     "pl": 368.4,
+     "cum": -9.51
+    },
+    {
+     "i": 6,
+     "date": "2026-11-24",
+     "pl": -239.84,
+     "cum": -249.35
+    },
+    {
+     "i": 7,
+     "date": "2026-11-24",
+     "pl": -239.84,
+     "cum": -489.19
+    },
+    {
+     "i": 8,
+     "date": "2026-11-24",
+     "pl": -239.84,
+     "cum": -729.03
+    },
+    {
+     "i": 9,
+     "date": "2026-11-24",
+     "pl": 361.28,
+     "cum": -367.75
+    },
+    {
+     "i": 10,
+     "date": "2026-12-01",
+     "pl": 365.93,
+     "cum": -1.82
+    },
+    {
+     "i": 11,
+     "date": "2026-12-07",
+     "pl": 364.0,
+     "cum": 362.18
+    },
+    {
+     "i": 12,
+     "date": "2026-12-07",
+     "pl": 372.57,
+     "cum": 734.75
+    },
+    {
+     "i": 13,
+     "date": "2026-12-07",
+     "pl": 361.6,
+     "cum": 1096.35
+    },
+    {
+     "i": 14,
+     "date": "2026-12-09",
+     "pl": -259.2,
+     "cum": 837.15
+    },
+    {
+     "i": 15,
+     "date": "2026-12-09",
+     "pl": -246.84,
+     "cum": 590.31
+    }
+   ],
+   "trades": [
+    {
+     "ticket": 252463290,
+     "symbol": "NAS100",
+     "dir": "LONG",
+     "opened": "2026-12-09 21:40",
+     "closed": "2026-12-09 21:40",
+     "pl": -246.84
+    },
+    {
+     "ticket": 252341884,
+     "symbol": "EURUSDp",
+     "dir": "LONG",
+     "opened": "2026-12-09 19:00",
+     "closed": "2026-12-09 19:05",
+     "pl": -259.2
+    },
+    {
+     "ticket": 250275652,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-12-07 11:39",
+     "closed": "2026-12-07 12:49",
+     "pl": 361.6
+    },
+    {
+     "ticket": 250152279,
+     "symbol": "NAS100",
+     "dir": "LONG",
+     "opened": "2026-12-07 07:30",
+     "closed": "2026-12-07 09:24",
+     "pl": 372.57
+    },
+    {
+     "ticket": 249125926,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-12-04 19:14",
+     "closed": "2026-12-07 00:58",
+     "pl": 364.0
+    },
+    {
+     "ticket": 239613840,
+     "symbol": "USDJPYp",
+     "dir": "LONG",
+     "opened": "2026-11-20 15:24",
+     "closed": "2026-12-01 15:04",
+     "pl": 365.93
+    },
+    {
+     "ticket": 241025075,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-11-24 04:45",
+     "closed": "2026-11-24 08:56",
+     "pl": 361.28
+    },
+    {
+     "ticket": 240945545,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-11-23 23:58",
+     "closed": "2026-11-24 01:01",
+     "pl": -239.84
+    },
+    {
+     "ticket": 240945544,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-11-23 23:58",
+     "closed": "2026-11-24 01:01",
+     "pl": -239.84
+    },
+    {
+     "ticket": 240945543,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-11-23 23:58",
+     "closed": "2026-11-24 01:01",
+     "pl": -239.84
+    },
+    {
+     "ticket": 238880539,
+     "symbol": "EURUSDp",
+     "dir": "SHORT",
+     "opened": "2026-11-19 13:35",
+     "closed": "2026-11-23 15:50",
+     "pl": 368.4
+    },
+    {
+     "ticket": 239168552,
+     "symbol": "USDJPYp",
+     "dir": "LONG",
+     "opened": "2026-11-19 23:33",
+     "closed": "2026-11-20 09:52",
+     "pl": -250.22
+    },
+    {
+     "ticket": 237622851,
+     "symbol": "USDJPYp",
+     "dir": "SHORT",
+     "opened": "2026-11-17 12:09",
+     "closed": "2026-11-19 07:41",
+     "pl": -249.61
+    },
+    {
+     "ticket": 237425024,
+     "symbol": "NAS100",
+     "dir": "LONG",
+     "opened": "2026-11-17 00:32",
+     "closed": "2026-11-17 01:18",
+     "pl": 366.4
+    },
+    {
+     "ticket": 237376487,
+     "symbol": "NAS100",
+     "dir": "LONG",
+     "opened": "2026-11-16 21:00",
+     "closed": "2026-11-16 23:42",
+     "pl": -244.48
+    }
+   ],
+   "open_trades": [
+    {
+     "ticket": 249134915,
+     "symbol": "USDJPYp",
+     "dir": "LONG",
+     "opened": "2026-12-04 18:00",
+     "pl": 106.8
     }
    ]
   }
