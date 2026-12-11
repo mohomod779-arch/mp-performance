@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T14:14:01Z",
- "content_hash": "7efbdb506dd89f5487445765c45fab4668c4c77af7b9c0ea01c30116ede5560a",
+ "generated_at": "2026-12-11T14:44:01Z",
+ "content_hash": "ad1d18fbfe7788badef35076236acbfd0fa58a5d219eaa498004d5b510ef170b",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -3255,22 +3255,22 @@
    "market": "XAUUSD",
    "desc": "ذهب، صفقة ليلية",
    "stats": {
-    "net_pl": -839.2,
-    "trades": 22,
-    "wins": 10,
+    "net_pl": -673.05,
+    "trades": 23,
+    "wins": 11,
     "losses": 12,
-    "win_rate": 45.5,
-    "profit_factor": 0.72,
-    "avg_win": 210.59,
+    "win_rate": 47.8,
+    "profit_factor": 0.77,
+    "avg_win": 206.55,
     "avg_loss": -245.42,
     "best": 815.75,
     "worst": -414.45,
     "max_dd": 1193.3,
-    "dd_now": 839.2,
-    "loss_streak_now": 1,
+    "dd_now": 673.05,
+    "loss_streak_now": 0,
     "loss_streak_max": 3,
-    "open_pl": 117.75,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-05"
    },
    "monthly": [
@@ -3282,9 +3282,9 @@
     },
     {
      "month": "2026-12",
-     "pl": -21.75,
-     "trades": 8,
-     "wins": 5
+     "pl": 144.4,
+     "trades": 9,
+     "wins": 6
     }
    ],
    "curve": [
@@ -3419,9 +3419,23 @@
      "date": "2026-12-10",
      "pl": -385.15,
      "cum": -839.2
+    },
+    {
+     "i": 23,
+     "date": "2026-12-11",
+     "pl": 166.15,
+     "cum": -673.05
     }
    ],
    "trades": [
+    {
+     "ticket": 253166731,
+     "symbol": "XAUUSDp",
+     "dir": "LONG",
+     "opened": "2026-12-10 21:00",
+     "closed": "2026-12-11 14:30",
+     "pl": 166.15
+    },
     {
      "ticket": 252463129,
      "symbol": "XAUUSDp",
@@ -3599,15 +3613,7 @@
      "pl": -330.35
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 253166731,
-     "symbol": "XAUUSDp",
-     "dir": "LONG",
-     "opened": "2026-12-10 21:00",
-     "pl": 117.75
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S13",
@@ -3629,7 +3635,7 @@
     "dd_now": 506.04,
     "loss_streak_now": 2,
     "loss_streak_max": 3,
-    "open_pl": 125.87,
+    "open_pl": 133.22,
     "open_count": 1,
     "first_trade": "2026-11-16"
    },
@@ -3867,7 +3873,7 @@
      "symbol": "USDJPYp",
      "dir": "LONG",
      "opened": "2026-12-04 18:00",
-     "pl": 125.87
+     "pl": 133.22
     }
    ]
   }
