@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-11T14:44:01Z",
- "content_hash": "ad1d18fbfe7788badef35076236acbfd0fa58a5d219eaa498004d5b510ef170b",
+ "generated_at": "2026-12-11T15:14:01Z",
+ "content_hash": "3dd047aba4482c73a4d27b30052ea9ebb74ad9c9244e14f490f08e759c54b075",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -2833,19 +2833,19 @@
    "market": "NAS100",
    "desc": "كسر نطاق ما قبل افتتاح نيويورك",
    "stats": {
-    "net_pl": 3071.62,
-    "trades": 27,
+    "net_pl": 2971.96,
+    "trades": 28,
     "wins": 5,
-    "losses": 22,
-    "win_rate": 18.5,
-    "profit_factor": 2.37,
+    "losses": 23,
+    "win_rate": 17.9,
+    "profit_factor": 2.27,
     "avg_win": 1063.97,
-    "avg_loss": -102.19,
+    "avg_loss": -102.08,
     "best": 3638.04,
     "worst": -245.43,
-    "max_dd": 1189.2,
-    "dd_now": 1189.2,
-    "loss_streak_now": 5,
+    "max_dd": 1288.86,
+    "dd_now": 1288.86,
+    "loss_streak_now": 6,
     "loss_streak_max": 9,
     "open_pl": 0,
     "open_count": 0,
@@ -2860,8 +2860,8 @@
     },
     {
      "month": "2026-12",
-     "pl": -376.53,
-     "trades": 8,
+     "pl": -476.19,
+     "trades": 9,
      "wins": 1
     }
    ],
@@ -3027,9 +3027,23 @@
      "date": "2026-12-10",
      "pl": -87.96,
      "cum": 3071.62
+    },
+    {
+     "i": 28,
+     "date": "2026-12-11",
+     "pl": -99.66,
+     "cum": 2971.96
     }
    ],
    "trades": [
+    {
+     "ticket": 253806557,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-12-11 15:00",
+     "closed": "2026-12-11 15:03",
+     "pl": -99.66
+    },
     {
      "ticket": 252946365,
      "symbol": "NAS100",
@@ -3635,7 +3649,7 @@
     "dd_now": 506.04,
     "loss_streak_now": 2,
     "loss_streak_max": 3,
-    "open_pl": 133.22,
+    "open_pl": 142.47,
     "open_count": 1,
     "first_trade": "2026-11-16"
    },
@@ -3873,7 +3887,7 @@
      "symbol": "USDJPYp",
      "dir": "LONG",
      "opened": "2026-12-04 18:00",
-     "pl": 133.22
+     "pl": 142.47
     }
    ]
   }
