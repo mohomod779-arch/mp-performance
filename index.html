@@ -136,9 +136,22 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-si
   let DATA = null, SHOW = 25;
   // strategies removed from the real cent account (owner decision); numbers = cent broker result at the stop
   const STOPPED = {
-    S9: {date: "2026-12-09", why: "على السنت: 18 صفقة، 4 رابحة، الصافي −$32.17، معامل الربح 0.41"},
-    S11: {date: "2026-12-14", why: "على السنت: 25 صفقة، 4 رابحة، الصافي −$17.21، معامل الربح 0.54، ترجع للستوب أغلب الوقت"},
+    S9: {date: "2026-12-09", since: "2026-12-09 23:05", cap: 75, why: "على السنت: 18 صفقة، 4 رابحة، الصافي −$32.17، معامل الربح 0.41"},
+    S11: {date: "2026-12-14", since: "2026-12-14 17:14", cap: 150, why: "على السنت: 25 صفقة، 4 رابحة، الصافي −$17.21، معامل الربح 0.54، ترجع للستوب أغلب الوقت"},
   };
+  // return rule: 25 winning NEW demo trades within `cap` trades, with positive net
+  let DEMO = null;
+  function counter(k) {
+    const c = STOPPED[k], d = DEMO && DEMO.strategies.find(x => x.key === k);
+    if (!d) return "";
+    let n = 0, w = 0, net = 0;
+    for (const t of d.trades.filter(t => t.opened > c.since).sort((a, b) => a.closed.localeCompare(b.closed))) {
+      if (w >= 25 || n >= c.cap) break;
+      n++; net += t.pl; if (t.pl > 0) w++;
+    }
+    const state = w >= 25 ? (net > 0 ? "✅ تحقق الشرط، الرجوع بأمرك" : "❌ ما تحقق: الصافي مو موجب") : (n >= c.cap ? "❌ ما تحقق: خلصت الصفقات" : "بعده يعدّ");
+    return `<br>شرط الرجوع (ديمو): رابحة ${ltr(w + "/25")} · صفقات ${ltr(n + "/" + c.cap)} · الصافي ${m$(net)} · ${state}`;
+  }
   const stopTag = k => STOPPED[k] ? '<span class="stoptag">⛔ ديمو فقط</span>' : "";
 
   function el(tag, attrs, parent) {
@@ -254,7 +267,7 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-si
     const st = s.stats;
     $("net").textContent = fmt$(st.net_pl); $("net").className = "big num " + cls(st.net_pl);
     $("netsub").innerHTML = `${esc(s.label)} · ${ltr(s.market)}<br>${esc(s.desc)}${st.first_trade ? " · أول صفقة " + ltr(st.first_trade) : ""}` +
-      (STOPPED[s.key] ? `<div class="stopbox"><b>⛔ موقوفة عن الحساب الحقيقي من ${ltr(STOPPED[s.key].date)}</b> · ديمو فقط<br>${esc(STOPPED[s.key].why)}</div>` : "");
+      (STOPPED[s.key] ? `<div class="stopbox"><b>⛔ موقوفة عن الحساب الحقيقي من ${ltr(STOPPED[s.key].date)}</b> · ديمو فقط<br>${esc(STOPPED[s.key].why)}${counter(s.key)}</div>` : "");
     const items = [
       ["الصفقات المغلقة", st.trades],
       ["نسبة الربح", st.win_rate + "%"],
@@ -285,6 +298,8 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-si
     $("overview").innerHTML = `<table class="overview"><thead><tr><th>الاستراتيجية</th><th class="hide-sm">السوق</th><th class="num">الصفقات</th><th class="num">نسبة الربح</th><th class="num">الصافي</th><th class="num hide-sm">التراجع الحالي</th><th class="num">خسائر متتالية</th></tr></thead><tbody>${rows}</tbody></table>`;
     document.querySelectorAll(".overview tbody tr").forEach(tr => tr.addEventListener("click", () => { SHOW = 25; render(tr.dataset.k); window.scrollTo({top: 0, behavior: "smooth"}); }));
   }
+
+  fetch("data.json?t=" + Date.now(), {cache: "no-store"}).then(r => r.ok ? r.json() : null).then(d => { DEMO = d; if (CUR) render(CUR.key); }).catch(() => {});
 
   fetch("data.json?t=" + Date.now(), {cache: "no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
     DATA = d;
