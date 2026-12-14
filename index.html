@@ -63,6 +63,9 @@ tr.sel td{background:rgba(53,214,232,.06)}
 footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--dim)}
 .err{color:var(--red);margin-top:24px}
 @media (max-width:600px){.hide-sm{display:none}}
+.stopbox{margin:10px 0 0;padding:8px 12px;border:1px solid rgba(248,113,113,.45);border-radius:6px;color:var(--ink);font-size:14px}
+.stopbox b,.stoptag{color:var(--red)}
+.stoptag{font-size:11.5px;border:1px solid rgba(248,113,113,.45);border-radius:4px;padding:0 6px;margin-inline-start:6px;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -131,6 +134,12 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-si
   const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const ltr = s => `<bdi class="num" dir="ltr">${esc(s)}</bdi>`;
   let DATA = null, SHOW = 25;
+  // strategies removed from the real cent account (owner decision); numbers = cent broker result at the stop
+  const STOPPED = {
+    S9: {date: "2026-12-09", why: "على السنت: 18 صفقة، 4 رابحة، الصافي −$32.17، معامل الربح 0.41"},
+    S11: {date: "2026-12-14", why: "على السنت: 25 صفقة، 4 رابحة، الصافي −$17.21، معامل الربح 0.54، ترجع للستوب أغلب الوقت"},
+  };
+  const stopTag = k => STOPPED[k] ? '<span class="stoptag">⛔ ديمو فقط</span>' : "";
 
   function el(tag, attrs, parent) {
     const n = document.createElementNS(NS, tag);
@@ -244,7 +253,8 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-si
     if (location.hash !== "#" + s.key) history.replaceState(null, "", "#" + s.key);
     const st = s.stats;
     $("net").textContent = fmt$(st.net_pl); $("net").className = "big num " + cls(st.net_pl);
-    $("netsub").innerHTML = `${esc(s.label)} · ${ltr(s.market)}<br>${esc(s.desc)}${st.first_trade ? " · أول صفقة " + ltr(st.first_trade) : ""}`;
+    $("netsub").innerHTML = `${esc(s.label)} · ${ltr(s.market)}<br>${esc(s.desc)}${st.first_trade ? " · أول صفقة " + ltr(st.first_trade) : ""}` +
+      (STOPPED[s.key] ? `<div class="stopbox"><b>⛔ موقوفة عن الحساب الحقيقي من ${ltr(STOPPED[s.key].date)}</b> · ديمو فقط<br>${esc(STOPPED[s.key].why)}</div>` : "");
     const items = [
       ["الصفقات المغلقة", st.trades],
       ["نسبة الربح", st.win_rate + "%"],
@@ -271,7 +281,7 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-si
   }
 
   function overview() {
-    const rows = DATA.strategies.map(s => { const st = s.stats; return `<tr data-k="${esc(s.key)}"><td><b>${esc(s.key)}</b></td><td class="hide-sm">${ltr(s.market)}</td><td class="num">${st.trades}</td><td class="num">${st.win_rate}%</td><td class="num ${cls(st.net_pl)}">${m$(st.net_pl)}</td><td class="num hide-sm">${m$(-st.dd_now)}</td><td class="num">${st.loss_streak_now}</td></tr>`; }).join("");
+    const rows = DATA.strategies.map(s => { const st = s.stats; return `<tr data-k="${esc(s.key)}"><td><b>${esc(s.key)}</b>${stopTag(s.key)}</td><td class="hide-sm">${ltr(s.market)}</td><td class="num">${st.trades}</td><td class="num">${st.win_rate}%</td><td class="num ${cls(st.net_pl)}">${m$(st.net_pl)}</td><td class="num hide-sm">${m$(-st.dd_now)}</td><td class="num">${st.loss_streak_now}</td></tr>`; }).join("");
     $("overview").innerHTML = `<table class="overview"><thead><tr><th>الاستراتيجية</th><th class="hide-sm">السوق</th><th class="num">الصفقات</th><th class="num">نسبة الربح</th><th class="num">الصافي</th><th class="num hide-sm">التراجع الحالي</th><th class="num">خسائر متتالية</th></tr></thead><tbody>${rows}</tbody></table>`;
     document.querySelectorAll(".overview tbody tr").forEach(tr => tr.addEventListener("click", () => { SHOW = 25; render(tr.dataset.k); window.scrollTo({top: 0, behavior: "smooth"}); }));
   }
@@ -279,7 +289,7 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-si
   fetch("data.json?t=" + Date.now(), {cache: "no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
     DATA = d;
     const sel = $("strat");
-    sel.innerHTML = d.strategies.map(s => `<option value="${esc(s.key)}">${esc(s.label)}</option>`).join("");
+    sel.innerHTML = d.strategies.map(s => `<option value="${esc(s.key)}">${STOPPED[s.key] ? "⛔ " : ""}${esc(s.label)}</option>`).join("");
     sel.addEventListener("change", () => { SHOW = 25; render(sel.value); });
     const g = d.generated_at.replace("T", " ").replace("Z", "");
     $("meta").innerHTML = `آخر تحديث ${ltr(g + " UTC")} · حساب تجريبي ${ltr(d.account)} · أرقام من صفقات الوسيط نفسها`;
