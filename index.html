@@ -152,7 +152,8 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-si
     const state = w >= 25 ? (net > 0 ? "✅ تحقق الشرط، الرجوع بأمرك" : "❌ ما تحقق: الصافي مو موجب") : (n >= c.cap ? "❌ ما تحقق: خلصت الصفقات" : "بعده يعدّ");
     return `<br>شرط الرجوع (ديمو): رابحة ${ltr(w + "/25")} · صفقات ${ltr(n + "/" + c.cap)} · الصافي ${m$(net)} · ${state}`;
   }
-  const stopTag = k => STOPPED[k] ? '<span class="stoptag">⛔ ديمو فقط</span>' : "";
+  const TRIAL = {S10: "تجريبية فقط: ستوبها 3 بيب، والديمو ينفذه على سعره بالضبط، فنتيجتها أحلى من حساب حقيقي. الباك تست فشل على 2016 إلى 2020."};
+  const stopTag = k => TRIAL[k] ? '<span class="stoptag">تجريبية</span>' : STOPPED[k] ? '<span class="stoptag">⛔ ديمو فقط</span>' : "";
 
   function el(tag, attrs, parent) {
     const n = document.createElementNS(NS, tag);
@@ -267,7 +268,8 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-si
     const st = s.stats;
     $("net").textContent = fmt$(st.net_pl); $("net").className = "big num " + cls(st.net_pl);
     $("netsub").innerHTML = `${esc(s.label)} · ${ltr(s.market)}<br>${esc(s.desc)}${st.first_trade ? " · أول صفقة " + ltr(st.first_trade) : ""}` +
-      (STOPPED[s.key] ? `<div class="stopbox"><b>⛔ موقوفة عن الحساب الحقيقي من ${ltr(STOPPED[s.key].date)}</b> · ديمو فقط<br>${esc(STOPPED[s.key].why)}${counter(s.key)}</div>` : "");
+      (STOPPED[s.key] ? `<div class="stopbox"><b>⛔ موقوفة عن الحساب الحقيقي من ${ltr(STOPPED[s.key].date)}</b> · ديمو فقط<br>${esc(STOPPED[s.key].why)}${counter(s.key)}</div>` : "") +
+      (TRIAL[s.key] ? `<div class="stopbox"><b>تجريبية</b> · ${esc(TRIAL[s.key])}</div>` : "");
     const items = [
       ["الصفقات المغلقة", st.trades],
       ["نسبة الربح", st.win_rate + "%"],
