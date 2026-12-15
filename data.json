@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T14:14:01Z",
- "content_hash": "7b24503759910710671e922ef59f362c4d7f8394856280e5748bd3a6ff6fc489",
+ "generated_at": "2026-12-15T14:44:01Z",
+ "content_hash": "a429802682d9b910b47d506a9633c916c8e6e257953e1d2e1d49bcc876bf9c21",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -3677,22 +3677,22 @@
    "market": "XAUUSD",
    "desc": "ذهب، صفقة ليلية",
    "stats": {
-    "net_pl": -802.85,
-    "trades": 24,
-    "wins": 11,
+    "net_pl": -705.5,
+    "trades": 25,
+    "wins": 12,
     "losses": 13,
-    "win_rate": 45.8,
-    "profit_factor": 0.74,
-    "avg_win": 206.55,
+    "win_rate": 48.0,
+    "profit_factor": 0.77,
+    "avg_win": 197.45,
     "avg_loss": -236.53,
     "best": 815.75,
     "worst": -414.45,
     "max_dd": 1193.3,
-    "dd_now": 802.85,
-    "loss_streak_now": 1,
+    "dd_now": 705.5,
+    "loss_streak_now": 0,
     "loss_streak_max": 3,
-    "open_pl": 88.85,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-05"
    },
    "monthly": [
@@ -3704,9 +3704,9 @@
     },
     {
      "month": "2026-12",
-     "pl": 14.6,
-     "trades": 10,
-     "wins": 6
+     "pl": 111.95,
+     "trades": 11,
+     "wins": 7
     }
    ],
    "curve": [
@@ -3853,9 +3853,23 @@
      "date": "2026-12-14",
      "pl": -129.8,
      "cum": -802.85
+    },
+    {
+     "i": 25,
+     "date": "2026-12-15",
+     "pl": 97.35,
+     "cum": -705.5
     }
    ],
    "trades": [
+    {
+     "ticket": 255126277,
+     "symbol": "XAUUSDp",
+     "dir": "LONG",
+     "opened": "2026-12-14 21:00",
+     "closed": "2026-12-15 14:30",
+     "pl": 97.35
+    },
     {
      "ticket": 254058683,
      "symbol": "XAUUSDp",
@@ -4049,15 +4063,7 @@
      "pl": -330.35
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 255126277,
-     "symbol": "XAUUSDp",
-     "dir": "LONG",
-     "opened": "2026-12-14 21:00",
-     "pl": 88.85
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S13",
