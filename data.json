@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T20:44:01Z",
- "content_hash": "eef99500977888803a6a9965b0da93f92c0d3cde42970dc7794f17b4fa60163f",
+ "generated_at": "2026-12-15T21:14:01Z",
+ "content_hash": "31a82c98b4ffcefd81bde4a62fd46ec13721ae0612352eab2d95a12f5d7acdb6",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -2755,22 +2755,22 @@
    "market": "NAS100",
    "desc": "ناسداك، صفقات يومية قليلة",
    "stats": {
-    "net_pl": 2876.62,
-    "trades": 12,
-    "wins": 10,
+    "net_pl": 3356.37,
+    "trades": 13,
+    "wins": 11,
     "losses": 2,
-    "win_rate": 83.3,
-    "profit_factor": 8.65,
-    "avg_win": 325.26,
+    "win_rate": 84.6,
+    "profit_factor": 9.93,
+    "avg_win": 339.31,
     "avg_loss": -188.0,
     "best": 514.8,
     "worst": -208.43,
     "max_dd": 208.43,
-    "dd_now": 167.58,
-    "loss_streak_now": 1,
+    "dd_now": 0.0,
+    "loss_streak_now": 0,
     "loss_streak_max": 1,
-    "open_pl": 214.5,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-10-22"
    },
    "monthly": [
@@ -2788,9 +2788,9 @@
     },
     {
      "month": "2026-12",
-     "pl": -2.78,
-     "trades": 2,
-     "wins": 1
+     "pl": 476.97,
+     "trades": 3,
+     "wins": 2
     }
    ],
    "curve": [
@@ -2865,9 +2865,23 @@
      "date": "2026-12-11",
      "pl": -167.58,
      "cum": 2876.62
+    },
+    {
+     "i": 13,
+     "date": "2026-12-15",
+     "pl": 479.75,
+     "cum": 3356.37
     }
    ],
    "trades": [
+    {
+     "ticket": 255903871,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-12-15 16:35",
+     "closed": "2026-12-15 20:50",
+     "pl": 479.75
+    },
     {
      "ticket": 253838058,
      "symbol": "NAS100",
@@ -2965,15 +2979,7 @@
      "pl": 451.0
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 255903871,
-     "symbol": "NAS100",
-     "dir": "SHORT",
-     "opened": "2026-12-15 16:35",
-     "pl": 214.5
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S10",
@@ -3263,22 +3269,22 @@
    "market": "NAS100",
    "desc": "كسر نطاق ما قبل افتتاح نيويورك",
    "stats": {
-    "net_pl": 2878.21,
-    "trades": 29,
-    "wins": 5,
+    "net_pl": 3385.73,
+    "trades": 30,
+    "wins": 6,
     "losses": 24,
-    "win_rate": 17.2,
-    "profit_factor": 2.18,
-    "avg_win": 1063.97,
+    "win_rate": 20.0,
+    "profit_factor": 2.39,
+    "avg_win": 971.23,
     "avg_loss": -101.74,
     "best": 3638.04,
     "worst": -245.43,
     "max_dd": 1382.61,
-    "dd_now": 1382.61,
-    "loss_streak_now": 7,
+    "dd_now": 875.09,
+    "loss_streak_now": 0,
     "loss_streak_max": 9,
-    "open_pl": 228.54,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-03"
    },
    "monthly": [
@@ -3290,9 +3296,9 @@
     },
     {
      "month": "2026-12",
-     "pl": -569.94,
-     "trades": 10,
-     "wins": 1
+     "pl": -62.42,
+     "trades": 11,
+     "wins": 2
     }
    ],
    "curve": [
@@ -3469,9 +3475,23 @@
      "date": "2026-12-14",
      "pl": -93.75,
      "cum": 2878.21
+    },
+    {
+     "i": 30,
+     "date": "2026-12-15",
+     "pl": 507.52,
+     "cum": 3385.73
     }
    ],
    "trades": [
+    {
+     "ticket": 255807649,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-12-15 14:50",
+     "closed": "2026-12-15 21:00",
+     "pl": 507.52
+    },
     {
      "ticket": 254910135,
      "symbol": "NAS100",
@@ -3705,15 +3725,7 @@
      "pl": -245.43
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 255807649,
-     "symbol": "NAS100",
-     "dir": "SHORT",
-     "opened": "2026-12-15 14:50",
-     "pl": 228.54
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S12G",
@@ -3735,8 +3747,8 @@
     "dd_now": 705.5,
     "loss_streak_now": 0,
     "loss_streak_max": 3,
-    "open_pl": 0,
-    "open_count": 0,
+    "open_pl": 12.75,
+    "open_count": 1,
     "first_trade": "2026-11-05"
    },
    "monthly": [
@@ -4107,7 +4119,15 @@
      "pl": -330.35
     }
    ],
-   "open_trades": []
+   "open_trades": [
+    {
+     "ticket": 256086220,
+     "symbol": "XAUUSDp",
+     "dir": "LONG",
+     "opened": "2026-12-15 21:00",
+     "pl": 12.75
+    }
+   ]
   },
   {
    "key": "S13",
