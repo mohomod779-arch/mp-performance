@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T13:14:01Z",
- "content_hash": "23b084a5c47d71def7c7cae38652a937bbd5bd09f850173263ef87de15b9719b",
+ "generated_at": "2026-12-15T13:44:01Z",
+ "content_hash": "5bfb68004084be70040a9fb81f477d1cefe7fe9c5f18a710f2d22dda93b199a2",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -11,19 +11,19 @@
    "market": "XAUUSD",
    "desc": "ذهب، جلستا لندن ونيويورك",
    "stats": {
-    "net_pl": 5149.38,
-    "trades": 124,
-    "wins": 53,
+    "net_pl": 5694.18,
+    "trades": 125,
+    "wins": 54,
     "losses": 71,
-    "win_rate": 42.7,
-    "profit_factor": 1.31,
-    "avg_win": 413.95,
+    "win_rate": 43.2,
+    "profit_factor": 1.34,
+    "avg_win": 416.37,
     "avg_loss": -236.48,
     "best": 822.0,
     "worst": -309.4,
     "max_dd": 1499.71,
-    "dd_now": 1053.58,
-    "loss_streak_now": 4,
+    "dd_now": 508.78,
+    "loss_streak_now": 0,
     "loss_streak_max": 6,
     "open_pl": 0,
     "open_count": 0,
@@ -50,9 +50,9 @@
     },
     {
      "month": "2026-12",
-     "pl": 805.71,
-     "trades": 21,
-     "wins": 10
+     "pl": 1350.51,
+     "trades": 22,
+     "wins": 11
     }
    ],
    "curve": [
@@ -799,9 +799,23 @@
      "date": "2026-12-15",
      "pl": -248.67,
      "cum": 5149.38
+    },
+    {
+     "i": 125,
+     "date": "2026-12-15",
+     "pl": 544.8,
+     "cum": 5694.18
     }
    ],
    "trades": [
+    {
+     "ticket": 255726524,
+     "symbol": "XAUUSDp",
+     "dir": "SHORT",
+     "opened": "2026-12-15 13:25",
+     "closed": "2026-12-15 13:37",
+     "pl": 544.8
+    },
     {
      "ticket": 255585728,
      "symbol": "XAUUSDp",
@@ -3677,7 +3691,7 @@
     "dd_now": 802.85,
     "loss_streak_now": 1,
     "loss_streak_max": 3,
-    "open_pl": 236.55,
+    "open_pl": 158.1,
     "open_count": 1,
     "first_trade": "2026-11-05"
    },
@@ -4041,7 +4055,7 @@
      "symbol": "XAUUSDp",
      "dir": "LONG",
      "opened": "2026-12-14 21:00",
-     "pl": 236.55
+     "pl": 158.1
     }
    ]
   },
