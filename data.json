@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T07:44:01Z",
- "content_hash": "5020854d049af32c59eba70835965b91beec4fbf5788b865c54bcb0cf2a49496",
+ "generated_at": "2026-12-15T08:14:01Z",
+ "content_hash": "7a044c39f75f32de5cbf168b655248abb43ea6eb8b4e1c1f8ebd5012aba6d726",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -3649,7 +3649,7 @@
     "dd_now": 802.85,
     "loss_streak_now": 1,
     "loss_streak_max": 3,
-    "open_pl": 230.35,
+    "open_pl": 210.5,
     "open_count": 1,
     "first_trade": "2026-11-05"
    },
@@ -4013,7 +4013,7 @@
      "symbol": "XAUUSDp",
      "dir": "LONG",
      "opened": "2026-12-14 21:00",
-     "pl": 230.35
+     "pl": 210.5
     }
    ]
   },
@@ -4037,7 +4037,7 @@
     "dd_now": 979.16,
     "loss_streak_now": 4,
     "loss_streak_max": 4,
-    "open_pl": 320.75,
+    "open_pl": 303.2,
     "open_count": 1,
     "first_trade": "2026-11-16"
    },
@@ -4303,7 +4303,7 @@
      "symbol": "USDJPYp",
      "dir": "LONG",
      "opened": "2026-12-04 18:00",
-     "pl": 320.75
+     "pl": 303.2
     }
    ]
   }
