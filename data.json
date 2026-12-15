@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-15T11:44:01Z",
- "content_hash": "d18f3fe7bb7251acc8be59a340337cb525c545548c7fce4a23921eb488f500e3",
+ "generated_at": "2026-12-15T12:14:01Z",
+ "content_hash": "822cbeb7b9d31c1f1218750fce26734ff4e95bf3f9f4ceb253d9fed970db56b2",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -3677,7 +3677,7 @@
     "dd_now": 802.85,
     "loss_streak_now": 1,
     "loss_streak_max": 3,
-    "open_pl": 162.55,
+    "open_pl": 185.45,
     "open_count": 1,
     "first_trade": "2026-11-05"
    },
@@ -4041,7 +4041,7 @@
      "symbol": "XAUUSDp",
      "dir": "LONG",
      "opened": "2026-12-14 21:00",
-     "pl": 162.55
+     "pl": 185.45
     }
    ]
   },
@@ -4051,22 +4051,22 @@
    "market": "NAS100 / EURUSD / USDJPY",
    "desc": "الحارس: ناسداك ويورو وين، ديمو فقط",
    "stats": {
-    "net_pl": 117.19,
-    "trades": 17,
-    "wins": 7,
+    "net_pl": 483.22,
+    "trades": 18,
+    "wins": 8,
     "losses": 10,
-    "win_rate": 41.2,
-    "profit_factor": 1.05,
-    "avg_win": 365.74,
+    "win_rate": 44.4,
+    "profit_factor": 1.2,
+    "avg_win": 365.78,
     "avg_loss": -244.3,
     "best": 372.57,
     "worst": -259.2,
     "max_dd": 979.16,
-    "dd_now": 979.16,
-    "loss_streak_now": 4,
+    "dd_now": 613.13,
+    "loss_streak_now": 0,
     "loss_streak_max": 4,
-    "open_pl": 341.79,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-16"
    },
    "monthly": [
@@ -4078,9 +4078,9 @@
     },
     {
      "month": "2026-12",
-     "pl": 484.94,
-     "trades": 8,
-     "wins": 4
+     "pl": 850.97,
+     "trades": 9,
+     "wins": 5
     }
    ],
    "curve": [
@@ -4185,9 +4185,23 @@
      "date": "2026-12-14",
      "pl": -236.96,
      "cum": 117.19
+    },
+    {
+     "i": 18,
+     "date": "2026-12-15",
+     "pl": 366.03,
+     "cum": 483.22
     }
    ],
    "trades": [
+    {
+     "ticket": 249134915,
+     "symbol": "USDJPYp",
+     "dir": "LONG",
+     "opened": "2026-12-04 18:00",
+     "closed": "2026-12-15 12:06",
+     "pl": 366.03
+    },
     {
      "ticket": 254447193,
      "symbol": "NAS100",
@@ -4325,15 +4339,7 @@
      "pl": -244.48
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 249134915,
-     "symbol": "USDJPYp",
-     "dir": "LONG",
-     "opened": "2026-12-04 18:00",
-     "pl": 341.79
-    }
-   ]
+   "open_trades": []
   }
  ]
 }
