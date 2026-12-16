@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T15:44:00Z",
- "content_hash": "9a9593416955f3a8d098dc55ccb6182cabecb88bab9cd0c22232def93c3f642f",
+ "generated_at": "2026-12-16T16:14:00Z",
+ "content_hash": "9201eab7c839eacbbd7576b66113e192782e2ce1330db6ee504b4828496b03f4",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -25,7 +25,7 @@
     "dd_now": 312.24,
     "loss_streak_now": 1,
     "loss_streak_max": 6,
-    "open_pl": 132.45,
+    "open_pl": 115.05,
     "open_count": 1,
     "first_trade": "2026-09-14"
    },
@@ -1843,7 +1843,7 @@
      "symbol": "XAUUSDp",
      "dir": "SHORT",
      "opened": "2026-12-16 15:05",
-     "pl": 132.45
+     "pl": 115.05
     }
    ]
   },
@@ -1867,7 +1867,7 @@
     "dd_now": 3676.26,
     "loss_streak_now": 1,
     "loss_streak_max": 7,
-    "open_pl": 46.0,
+    "open_pl": 155.9,
     "open_count": 1,
     "first_trade": "2026-09-24"
    },
@@ -2789,7 +2789,7 @@
      "symbol": "NAS100",
      "dir": "SHORT",
      "opened": "2026-12-16 03:50",
-     "pl": 46.0
+     "pl": 155.9
     }
    ]
   },
@@ -4199,22 +4199,22 @@
    "market": "NAS100 / EURUSD / USDJPY",
    "desc": "الحارس: ناسداك ويورو وين، ديمو فقط",
    "stats": {
-    "net_pl": 483.22,
-    "trades": 18,
-    "wins": 8,
+    "net_pl": 855.69,
+    "trades": 19,
+    "wins": 9,
     "losses": 10,
-    "win_rate": 44.4,
-    "profit_factor": 1.2,
-    "avg_win": 365.78,
+    "win_rate": 47.4,
+    "profit_factor": 1.35,
+    "avg_win": 366.52,
     "avg_loss": -244.3,
     "best": 372.57,
     "worst": -259.2,
     "max_dd": 979.16,
-    "dd_now": 613.13,
+    "dd_now": 240.66,
     "loss_streak_now": 0,
     "loss_streak_max": 4,
-    "open_pl": 110.5,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-16"
    },
    "monthly": [
@@ -4226,9 +4226,9 @@
     },
     {
      "month": "2026-12",
-     "pl": 850.97,
-     "trades": 9,
-     "wins": 5
+     "pl": 1223.44,
+     "trades": 10,
+     "wins": 6
     }
    ],
    "curve": [
@@ -4339,9 +4339,23 @@
      "date": "2026-12-15",
      "pl": 366.03,
      "cum": 483.22
+    },
+    {
+     "i": 19,
+     "date": "2026-12-16",
+     "pl": 372.47,
+     "cum": 855.69
     }
    ],
    "trades": [
+    {
+     "ticket": 256383811,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-12-16 08:34",
+     "closed": "2026-12-16 16:10",
+     "pl": 372.47
+    },
     {
      "ticket": 249134915,
      "symbol": "USDJPYp",
@@ -4487,15 +4501,7 @@
      "pl": -244.48
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 256383811,
-     "symbol": "NAS100",
-     "dir": "SHORT",
-     "opened": "2026-12-16 08:34",
-     "pl": 110.5
-    }
-   ]
+   "open_trades": []
   }
  ]
 }
