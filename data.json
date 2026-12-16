@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-16T13:14:00Z",
- "content_hash": "114483e8757c6b7860ea9e6d8726372ab53fd1fee1ba0c844a1c8f855fbf4ab0",
+ "generated_at": "2026-12-16T13:44:00Z",
+ "content_hash": "b9fda80bc5c6c4ce2cdc94fb5788eea96621972382758505f4fb6ebbe3599a3f",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -1859,7 +1859,7 @@
     "dd_now": 3676.26,
     "loss_streak_now": 1,
     "loss_streak_max": 7,
-    "open_pl": -75.9,
+    "open_pl": -52.2,
     "open_count": 1,
     "first_trade": "2026-09-24"
    },
@@ -2781,7 +2781,7 @@
      "symbol": "NAS100",
      "dir": "SHORT",
      "opened": "2026-12-16 03:50",
-     "pl": -75.9
+     "pl": -52.2
     }
    ]
   },
@@ -3769,22 +3769,22 @@
    "market": "XAUUSD",
    "desc": "ذهب، صفقة ليلية",
    "stats": {
-    "net_pl": -705.5,
-    "trades": 25,
+    "net_pl": -1076.0,
+    "trades": 26,
     "wins": 12,
-    "losses": 13,
-    "win_rate": 48.0,
-    "profit_factor": 0.77,
+    "losses": 14,
+    "win_rate": 46.2,
+    "profit_factor": 0.69,
     "avg_win": 197.45,
-    "avg_loss": -236.53,
+    "avg_loss": -246.1,
     "best": 815.75,
     "worst": -414.45,
     "max_dd": 1193.3,
-    "dd_now": 705.5,
-    "loss_streak_now": 0,
+    "dd_now": 1076.0,
+    "loss_streak_now": 1,
     "loss_streak_max": 3,
-    "open_pl": -335.85,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-05"
    },
    "monthly": [
@@ -3796,8 +3796,8 @@
     },
     {
      "month": "2026-12",
-     "pl": 111.95,
-     "trades": 11,
+     "pl": -258.55,
+     "trades": 12,
      "wins": 7
     }
    ],
@@ -3951,9 +3951,23 @@
      "date": "2026-12-15",
      "pl": 97.35,
      "cum": -705.5
+    },
+    {
+     "i": 26,
+     "date": "2026-12-16",
+     "pl": -370.5,
+     "cum": -1076.0
     }
    ],
    "trades": [
+    {
+     "ticket": 256086220,
+     "symbol": "XAUUSDp",
+     "dir": "LONG",
+     "opened": "2026-12-15 21:00",
+     "closed": "2026-12-16 13:30",
+     "pl": -370.5
+    },
     {
      "ticket": 255126277,
      "symbol": "XAUUSDp",
@@ -4155,15 +4169,7 @@
      "pl": -330.35
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 256086220,
-     "symbol": "XAUUSDp",
-     "dir": "LONG",
-     "opened": "2026-12-15 21:00",
-     "pl": -335.85
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S13",
@@ -4185,7 +4191,7 @@
     "dd_now": 613.13,
     "loss_streak_now": 0,
     "loss_streak_max": 4,
-    "open_pl": -96.73,
+    "open_pl": -56.44,
     "open_count": 1,
     "first_trade": "2026-11-16"
    },
@@ -4465,7 +4471,7 @@
      "symbol": "NAS100",
      "dir": "SHORT",
      "opened": "2026-12-16 08:34",
-     "pl": -96.73
+     "pl": -56.44
     }
    ]
   }
