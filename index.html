@@ -138,7 +138,7 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-si
   const STOPPED = {
     S9: {date: "2026-12-09", since: "2026-12-09 23:05", cap: 75, why: "على السنت: 18 صفقة، 4 رابحة، الصافي −$32.17، معامل الربح 0.41"},
     S11: {date: "2026-12-14", since: "2026-12-14 17:14", cap: 150, why: "على السنت: 25 صفقة، 4 رابحة، الصافي −$17.21، معامل الربح 0.54، ترجع للستوب أغلب الوقت"},
-    S12G: {date: "2026-12-17", since: "2026-12-17 00:44", cap: 50, why: "على السنت لحد الإيقاف: 24 صفقة، 11 رابحة، الصافي −$9.91، معامل الربح 0.72، ضربات الستوب أكلت ربح الباقي"},
+    S12G: {date: "2026-12-17", since: "2026-12-17 00:44", cap: 100, minWin: 75, why: "على السنت لحد الإيقاف: 24 صفقة، 11 رابحة، الصافي −$9.91، معامل الربح 0.72، ضربات الستوب أكلت ربح الباقي"},
   };
   // return rule: 25 winning NEW demo trades within `cap` trades, with positive net
   let DEMO = null;
@@ -148,10 +148,10 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-si
     let n = 0, w = 0, net = 0;
     for (const t of d.trades.filter(t => t.opened > c.since).sort((a, b) => a.closed.localeCompare(b.closed))) {
       if (w >= 25 || n >= c.cap) break;
-      n++; net += t.pl; if (t.pl > 0) w++;
+      n++; net += t.pl; if (t.pl > 0 && t.pl >= (c.minWin || 0)) w++;
     }
     const state = w >= 25 ? (net > 0 ? "✅ تحقق الشرط، الرجوع بأمرك" : "❌ ما تحقق: الصافي مو موجب") : (n >= c.cap ? "❌ ما تحقق: خلصت الصفقات" : "بعده يعدّ");
-    return `<br>شرط الرجوع (ديمو): رابحة ${ltr(w + "/25")} · صفقات ${ltr(n + "/" + c.cap)} · الصافي ${m$(net)} · ${state}`;
+    return `<br>شرط الرجوع (ديمو): رابحة${c.minWin ? " (" + ltr("$" + c.minWin) + " فأكثر)" : ""} ${ltr(w + "/25")} · صفقات ${ltr(n + "/" + c.cap)} · الصافي ${m$(net)} · ${state}`;
   }
   const TRIAL = {S10: "تجريبية فقط: ستوبها 3 بيب، والديمو ينفذه على سعره بالضبط، فنتيجتها أحلى من حساب حقيقي. الباك تست فشل على 2016 إلى 2020."};
   const stopTag = k => TRIAL[k] ? '<span class="stoptag">تجريبية</span>' : STOPPED[k] ? '<span class="stoptag">⛔ ديمو فقط</span>' : "";
