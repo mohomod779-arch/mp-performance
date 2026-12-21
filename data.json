@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-21T20:14:00Z",
- "content_hash": "cf2a51e5b8c83acb814ab399ec162130f021d1edf8f6eae35ebe00d82f0dcdaf",
+ "generated_at": "2026-12-21T20:44:00Z",
+ "content_hash": "4a4c7aac880fbb8a3c5ee439c2d05d308f714b44eb03dc2de3797699e24b9cc6",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -1957,7 +1957,7 @@
     "dd_now": 3943.86,
     "loss_streak_now": 2,
     "loss_streak_max": 7,
-    "open_pl": 175.08,
+    "open_pl": 178.87,
     "open_count": 1,
     "first_trade": "2026-09-24"
    },
@@ -2893,7 +2893,7 @@
      "symbol": "USDJPYp",
      "dir": "SHORT",
      "opened": "2026-12-21 06:50",
-     "pl": 175.08
+     "pl": 178.87
     }
    ]
   },
@@ -3149,7 +3149,7 @@
     "dd_now": 80.61,
     "loss_streak_now": 0,
     "loss_streak_max": 5,
-    "open_pl": 3.33,
+    "open_pl": -13.32,
     "open_count": 1,
     "first_trade": "2026-11-04"
    },
@@ -3457,7 +3457,7 @@
      "symbol": "AUDUSDp",
      "dir": "SHORT",
      "opened": "2026-12-21 16:00",
-     "pl": 3.33
+     "pl": -13.32
     }
    ]
   },
@@ -4451,7 +4451,7 @@
     "dd_now": 121.71,
     "loss_streak_now": 0,
     "loss_streak_max": 4,
-    "open_pl": 41.37,
+    "open_pl": 40.28,
     "open_count": 1,
     "first_trade": "2026-11-16"
    },
@@ -4773,7 +4773,7 @@
      "symbol": "USDJPYp",
      "dir": "LONG",
      "opened": "2026-12-17 21:00",
-     "pl": 41.37
+     "pl": 40.28
     }
    ]
   }
