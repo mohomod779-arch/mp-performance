@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T00:14:00Z",
- "content_hash": "b6375e1ef3e3660f87d731b4c49b0e1bffb008ace0bb1f617d6c36470b01b1b1",
+ "generated_at": "2026-12-22T00:44:00Z",
+ "content_hash": "f6a17c5d2dba16735d4742d112288cb51bf1dbbeff46a91620d6c17239154ef4",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -1957,7 +1957,7 @@
     "dd_now": 3943.86,
     "loss_streak_now": 2,
     "loss_streak_max": 7,
-    "open_pl": 330.87,
+    "open_pl": 361.34,
     "open_count": 2,
     "first_trade": "2026-09-24"
    },
@@ -2893,14 +2893,14 @@
      "symbol": "USDJPYp",
      "dir": "SHORT",
      "opened": "2026-12-21 06:50",
-     "pl": 129.62
+     "pl": 81.34
     },
     {
      "ticket": 258632207,
      "symbol": "NAS100",
      "dir": "SHORT",
      "opened": "2026-12-21 23:20",
-     "pl": 201.25
+     "pl": 280.0
     }
    ]
   },
@@ -3156,7 +3156,7 @@
     "dd_now": 200.49,
     "loss_streak_now": 1,
     "loss_streak_max": 5,
-    "open_pl": 222.99,
+    "open_pl": 179.73,
     "open_count": 3,
     "first_trade": "2026-11-04"
    },
@@ -3478,21 +3478,21 @@
      "symbol": "USDCADp",
      "dir": "LONG",
      "opened": "2026-12-22 00:00",
-     "pl": 113.1
+     "pl": 83.16
     },
     {
      "ticket": 258641731,
      "symbol": "AUDUSDp",
      "dir": "SHORT",
      "opened": "2026-12-22 00:00",
-     "pl": 76.59
+     "pl": 46.62
     },
     {
      "ticket": 258641732,
      "symbol": "NZDUSDp",
      "dir": "SHORT",
      "opened": "2026-12-22 00:00",
-     "pl": 33.3
+     "pl": 49.95
     }
    ]
   },
@@ -4036,7 +4036,7 @@
     "dd_now": 1476.05,
     "loss_streak_now": 2,
     "loss_streak_max": 3,
-    "open_pl": 28.65,
+    "open_pl": -10.55,
     "open_count": 1,
     "first_trade": "2026-11-05"
    },
@@ -4470,7 +4470,7 @@
      "symbol": "XAUUSDp",
      "dir": "LONG",
      "opened": "2026-12-21 21:00",
-     "pl": 28.65
+     "pl": -10.55
     }
    ]
   },
@@ -4494,7 +4494,7 @@
     "dd_now": 121.71,
     "loss_streak_now": 0,
     "loss_streak_max": 4,
-    "open_pl": 54.42,
+    "open_pl": 68.54,
     "open_count": 1,
     "first_trade": "2026-11-16"
    },
@@ -4816,7 +4816,7 @@
      "symbol": "USDJPYp",
      "dir": "LONG",
      "opened": "2026-12-17 21:00",
-     "pl": 54.42
+     "pl": 68.54
     }
    ]
   }
