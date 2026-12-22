@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T04:14:00Z",
- "content_hash": "ab7c66f0e68ef6559c5b29bb6dd02062c107c5985262d54d7c64b7d6c029e217",
+ "generated_at": "2026-12-22T04:44:00Z",
+ "content_hash": "647a29685397258fbdb36a396c45f31c0e3a7c1ac6b70f361c13f45f49a4a61b",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -1943,22 +1943,22 @@
    "market": "XAUUSD / NAS100 / FX",
    "desc": "مناطق دعم ومقاومة جديدة على فريم 15 دقيقة",
    "stats": {
-    "net_pl": 759.67,
-    "trades": 64,
-    "wins": 23,
+    "net_pl": 1270.67,
+    "trades": 65,
+    "wins": 24,
     "losses": 41,
-    "win_rate": 35.9,
-    "profit_factor": 1.08,
-    "avg_win": 469.66,
+    "win_rate": 36.9,
+    "profit_factor": 1.13,
+    "avg_win": 471.38,
     "avg_loss": -244.94,
     "best": 1631.84,
     "worst": -577.5,
     "max_dd": 3943.86,
-    "dd_now": 3943.86,
-    "loss_streak_now": 2,
+    "dd_now": 3432.86,
+    "loss_streak_now": 0,
     "loss_streak_max": 7,
-    "open_pl": 698.89,
-    "open_count": 2,
+    "open_pl": 208.25,
+    "open_count": 1,
     "first_trade": "2026-09-24"
    },
    "monthly": [
@@ -1982,9 +1982,9 @@
     },
     {
      "month": "2026-12",
-     "pl": -1141.39,
-     "trades": 13,
-     "wins": 3
+     "pl": -630.39,
+     "trades": 14,
+     "wins": 4
     }
    ],
    "curve": [
@@ -2371,9 +2371,23 @@
      "date": "2026-12-16",
      "pl": -267.6,
      "cum": 759.67
+    },
+    {
+     "i": 65,
+     "date": "2026-12-22",
+     "pl": 511.0,
+     "cum": 1270.67
     }
    ],
    "trades": [
+    {
+     "ticket": 258632207,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-12-21 23:20",
+     "closed": "2026-12-22 04:14",
+     "pl": 511.0
+    },
     {
      "ticket": 256261405,
      "symbol": "NAS100",
@@ -2893,14 +2907,7 @@
      "symbol": "USDJPYp",
      "dir": "SHORT",
      "opened": "2026-12-21 06:50",
-     "pl": 192.14
-    },
-    {
-     "ticket": 258632207,
-     "symbol": "NAS100",
-     "dir": "SHORT",
-     "opened": "2026-12-21 23:20",
-     "pl": 506.75
+     "pl": 208.25
     }
    ]
   },
@@ -4056,7 +4063,7 @@
     "dd_now": 1476.05,
     "loss_streak_now": 2,
     "loss_streak_max": 3,
-    "open_pl": -69.2,
+    "open_pl": -88.8,
     "open_count": 1,
     "first_trade": "2026-11-05"
    },
@@ -4490,7 +4497,7 @@
      "symbol": "XAUUSDp",
      "dir": "LONG",
      "opened": "2026-12-21 21:00",
-     "pl": -69.2
+     "pl": -88.8
     }
    ]
   },
@@ -4514,7 +4521,7 @@
     "dd_now": 121.71,
     "loss_streak_now": 0,
     "loss_streak_max": 4,
-    "open_pl": 36.75,
+    "open_pl": 31.85,
     "open_count": 1,
     "first_trade": "2026-11-16"
    },
@@ -4836,7 +4843,7 @@
      "symbol": "USDJPYp",
      "dir": "LONG",
      "opened": "2026-12-17 21:00",
-     "pl": 36.75
+     "pl": 31.85
     }
    ]
   }
