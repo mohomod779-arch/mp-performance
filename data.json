@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T15:44:01Z",
- "content_hash": "2889433fae7506d0b21cc33a9d60c2f9aaf98b0b15d7a856f029023a28d19b89",
+ "generated_at": "2026-12-24T16:14:01Z",
+ "content_hash": "383948502375f6ab3a60e0eb4368d8ac7151c014160b480bc849dc64f2c15ad0",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -3267,19 +3267,19 @@
    "market": "FX / XAUUSD",
    "desc": "ارتداد قصير على فريم 4 ساعات، 6 أزواج دولار والذهب",
    "stats": {
-    "net_pl": 661.41,
-    "trades": 24,
+    "net_pl": 541.53,
+    "trades": 25,
     "wins": 9,
-    "losses": 15,
-    "win_rate": 37.5,
-    "profit_factor": 1.37,
+    "losses": 16,
+    "win_rate": 36.0,
+    "profit_factor": 1.29,
     "avg_win": 270.5,
-    "avg_loss": -118.21,
+    "avg_loss": -118.31,
     "best": 279.77,
     "worst": -133.24,
     "max_dd": 594.58,
-    "dd_now": 0.0,
-    "loss_streak_now": 0,
+    "dd_now": 119.88,
+    "loss_streak_now": 1,
     "loss_streak_max": 5,
     "open_pl": 0,
     "open_count": 0,
@@ -3294,8 +3294,8 @@
     },
     {
      "month": "2026-12",
-     "pl": 1238.13,
-     "trades": 13,
+     "pl": 1118.25,
+     "trades": 14,
      "wins": 7
     }
    ],
@@ -3443,9 +3443,23 @@
      "date": "2026-12-22",
      "pl": 279.72,
      "cum": 661.41
+    },
+    {
+     "i": 25,
+     "date": "2026-12-24",
+     "pl": -119.88,
+     "cum": 541.53
     }
    ],
    "trades": [
+    {
+     "ticket": 259769062,
+     "symbol": "EURUSDp",
+     "dir": "SHORT",
+     "opened": "2026-12-24 16:00",
+     "closed": "2026-12-24 16:05",
+     "pl": -119.88
+    },
     {
      "ticket": 258641731,
      "symbol": "AUDUSDp",
@@ -3661,7 +3675,7 @@
     "dd_now": 386.43,
     "loss_streak_now": 4,
     "loss_streak_max": 9,
-    "open_pl": 319.5,
+    "open_pl": 479.7,
     "open_count": 1,
     "first_trade": "2026-11-03"
    },
@@ -4193,7 +4207,7 @@
      "symbol": "NAS100",
      "dir": "LONG",
      "opened": "2026-12-24 14:35",
-     "pl": 319.5
+     "pl": 479.7
     }
    ]
   },
@@ -4709,7 +4723,7 @@
     "dd_now": 0.0,
     "loss_streak_now": 0,
     "loss_streak_max": 4,
-    "open_pl": 43.41,
+    "open_pl": 68.87,
     "open_count": 2,
     "first_trade": "2026-11-16"
    },
@@ -5059,14 +5073,14 @@
      "symbol": "USDJPYp",
      "dir": "LONG",
      "opened": "2026-12-17 21:00",
-     "pl": 119.26
+     "pl": 130.37
     },
     {
      "ticket": 259567349,
      "symbol": "EURUSDp",
      "dir": "SHORT",
      "opened": "2026-12-24 07:05",
-     "pl": -75.85
+     "pl": -61.5
     }
    ]
   }
