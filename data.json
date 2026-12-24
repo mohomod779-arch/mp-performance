@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T20:44:01Z",
- "content_hash": "a635ee4bd3df3f14c3e7de0353ba1b153e5c4c7085162dd916a643c554220dce",
+ "generated_at": "2026-12-24T21:14:01Z",
+ "content_hash": "03390140791d051d697337bcf06b0984bb3b1641247c0f79031bc869948a586c",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -4737,7 +4737,7 @@
     "dd_now": 0.0,
     "loss_streak_now": 0,
     "loss_streak_max": 4,
-    "open_pl": 62.87,
+    "open_pl": 52.36,
     "open_count": 2,
     "first_trade": "2026-11-16"
    },
@@ -5087,14 +5087,14 @@
      "symbol": "USDJPYp",
      "dir": "LONG",
      "opened": "2026-12-17 21:00",
-     "pl": 113.3
+     "pl": 112.22
     },
     {
      "ticket": 259567349,
      "symbol": "EURUSDp",
      "dir": "SHORT",
      "opened": "2026-12-24 07:05",
-     "pl": -50.43
+     "pl": -59.86
     }
    ]
   }
