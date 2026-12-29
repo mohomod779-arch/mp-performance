@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T15:14:01Z",
- "content_hash": "1e2d68bc106df2db812a08f1fb039ad9a6535d2a35bb0629271b81960531f759",
+ "generated_at": "2026-12-29T15:44:01Z",
+ "content_hash": "db7682881c00e5977c569a3f38a284c1c2c5f71c3f4ad4cb382b259f22857808",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -11,22 +11,22 @@
    "market": "XAUUSD",
    "desc": "ذهب، جلستا لندن ونيويورك",
    "stats": {
-    "net_pl": 6014.48,
-    "trades": 143,
-    "wins": 62,
+    "net_pl": 6509.86,
+    "trades": 144,
+    "wins": 63,
     "losses": 81,
-    "win_rate": 43.4,
-    "profit_factor": 1.31,
-    "avg_win": 405.32,
+    "win_rate": 43.8,
+    "profit_factor": 1.34,
+    "avg_win": 406.75,
     "avg_loss": -235.99,
     "best": 822.0,
     "worst": -310.44,
     "max_dd": 1499.71,
-    "dd_now": 774.79,
-    "loss_streak_now": 1,
+    "dd_now": 279.41,
+    "loss_streak_now": 0,
     "loss_streak_max": 6,
-    "open_pl": 410.38,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-09-14"
    },
    "monthly": [
@@ -50,9 +50,9 @@
     },
     {
      "month": "2026-12",
-     "pl": 1670.81,
-     "trades": 40,
-     "wins": 19
+     "pl": 2166.19,
+     "trades": 41,
+     "wins": 20
     }
    ],
    "curve": [
@@ -913,9 +913,23 @@
      "date": "2026-12-29",
      "pl": -310.44,
      "cum": 6014.48
+    },
+    {
+     "i": 144,
+     "date": "2026-12-29",
+     "pl": 495.38,
+     "cum": 6509.86
     }
    ],
    "trades": [
+    {
+     "ticket": 260811917,
+     "symbol": "XAUUSDp",
+     "dir": "SHORT",
+     "opened": "2026-12-29 14:00",
+     "closed": "2026-12-29 15:21",
+     "pl": 495.38
+    },
     {
      "ticket": 260636499,
      "symbol": "XAUUSDp",
@@ -2061,15 +2075,7 @@
      "pl": 539.24
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 260811917,
-     "symbol": "XAUUSDp",
-     "dir": "SHORT",
-     "opened": "2026-12-29 14:00",
-     "pl": 410.38
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "S9",
@@ -4849,7 +4855,7 @@
     "dd_now": 0.0,
     "loss_streak_now": 0,
     "loss_streak_max": 4,
-    "open_pl": 69.7,
+    "open_pl": 74.21,
     "open_count": 1,
     "first_trade": "2026-11-16"
    },
@@ -5213,7 +5219,7 @@
      "symbol": "EURUSDp",
      "dir": "SHORT",
      "opened": "2026-12-24 07:05",
-     "pl": 69.7
+     "pl": 74.21
     }
    ]
   }
