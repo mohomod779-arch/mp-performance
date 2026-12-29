@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T17:44:01Z",
- "content_hash": "497ceb1f93c4fdc632e5570ecaa98a6c2f886eac7389314f6d140a2b67f11464",
+ "generated_at": "2026-12-29T18:14:01Z",
+ "content_hash": "d4b3130eb59ecaf3b9bfc46ce8202f124b4cc4109bcc93b08def01541766eedf",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -2083,22 +2083,22 @@
    "market": "XAUUSD / NAS100 / FX",
    "desc": "مناطق دعم ومقاومة جديدة على فريم 15 دقيقة",
    "stats": {
-    "net_pl": 598.11,
-    "trades": 69,
+    "net_pl": 288.06,
+    "trades": 70,
     "wins": 25,
-    "losses": 44,
-    "win_rate": 36.2,
-    "profit_factor": 1.05,
+    "losses": 45,
+    "win_rate": 35.7,
+    "profit_factor": 1.03,
     "avg_win": 469.9,
-    "avg_loss": -253.39,
+    "avg_loss": -254.65,
     "best": 1631.84,
     "worst": -577.5,
-    "max_dd": 4105.42,
-    "dd_now": 4105.42,
-    "loss_streak_now": 3,
+    "max_dd": 4415.47,
+    "dd_now": 4415.47,
+    "loss_streak_now": 4,
     "loss_streak_max": 7,
-    "open_pl": -264.6,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-09-24"
    },
    "monthly": [
@@ -2122,8 +2122,8 @@
     },
     {
      "month": "2026-12",
-     "pl": -1302.95,
-     "trades": 18,
+     "pl": -1613.0,
+     "trades": 19,
      "wins": 5
     }
    ],
@@ -2541,9 +2541,23 @@
      "date": "2026-12-27",
      "pl": -453.2,
      "cum": 598.11
+    },
+    {
+     "i": 70,
+     "date": "2026-12-29",
+     "pl": -310.05,
+     "cum": 288.06
     }
    ],
    "trades": [
+    {
+     "ticket": 260915479,
+     "symbol": "NAS100",
+     "dir": "LONG",
+     "opened": "2026-12-29 16:20",
+     "closed": "2026-12-29 18:01",
+     "pl": -310.05
+    },
     {
      "ticket": 259812947,
      "symbol": "NAS100",
@@ -3097,15 +3111,7 @@
      "pl": 523.55
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 260915479,
-     "symbol": "NAS100",
-     "dir": "LONG",
-     "opened": "2026-12-29 16:20",
-     "pl": -264.6
-    }
-   ]
+   "open_trades": []
   },
   {
    "key": "I3",
@@ -4863,7 +4869,7 @@
     "dd_now": 0.0,
     "loss_streak_now": 0,
     "loss_streak_max": 4,
-    "open_pl": 228.37,
+    "open_pl": 245.18,
     "open_count": 1,
     "first_trade": "2026-11-16"
    },
@@ -5227,7 +5233,7 @@
      "symbol": "EURUSDp",
      "dir": "SHORT",
      "opened": "2026-12-24 07:05",
-     "pl": 228.37
+     "pl": 245.18
     }
    ]
   }
