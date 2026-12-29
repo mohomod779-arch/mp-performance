@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T16:44:01Z",
- "content_hash": "57ba03cc28f8b17ed6a299a6b7d02093ae76db82bcb203a80fc6dd74b0b23edf",
+ "generated_at": "2026-12-29T17:14:01Z",
+ "content_hash": "f5c9fec8ac3cc78f7303df687e213279f6ce5b2e7b66145d4ede599e9865e206",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -2097,7 +2097,7 @@
     "dd_now": 4105.42,
     "loss_streak_now": 3,
     "loss_streak_max": 7,
-    "open_pl": 82.8,
+    "open_pl": -212.4,
     "open_count": 1,
     "first_trade": "2026-09-24"
    },
@@ -3103,7 +3103,7 @@
      "symbol": "NAS100",
      "dir": "LONG",
      "opened": "2026-12-29 16:20",
-     "pl": 82.8
+     "pl": -212.4
     }
    ]
   },
@@ -4863,7 +4863,7 @@
     "dd_now": 0.0,
     "loss_streak_now": 0,
     "loss_streak_max": 4,
-    "open_pl": 189.83,
+    "open_pl": 214.02,
     "open_count": 1,
     "first_trade": "2026-11-16"
    },
@@ -5227,7 +5227,7 @@
      "symbol": "EURUSDp",
      "dir": "SHORT",
      "opened": "2026-12-24 07:05",
-     "pl": 189.83
+     "pl": 214.02
     }
    ]
   }
