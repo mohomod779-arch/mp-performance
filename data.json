@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T12:44:00Z",
- "content_hash": "396f68000a15d81505401bba4a453b028b8116601c40f8d09b7092081acc015b",
+ "generated_at": "2026-12-30T13:14:00Z",
+ "content_hash": "7525c51aa846da7abfc3936aa36cdfbf4bd0afa0c96b0e345c558cadfcb7e712",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -4377,7 +4377,7 @@
     "dd_now": 1632.8,
     "loss_streak_now": 1,
     "loss_streak_max": 4,
-    "open_pl": -64.35,
+    "open_pl": -78.25,
     "open_count": 1,
     "first_trade": "2026-11-05"
    },
@@ -4867,7 +4867,7 @@
      "symbol": "XAUUSDp",
      "dir": "LONG",
      "opened": "2026-12-29 21:00",
-     "pl": -64.35
+     "pl": -78.25
     }
    ]
   },
@@ -4877,13 +4877,13 @@
    "market": "NAS100 / EURUSD / USDJPY",
    "desc": "الحارس: ناسداك ويورو وين، ديمو فقط",
    "stats": {
-    "net_pl": 1462.6,
-    "trades": 24,
-    "wins": 12,
+    "net_pl": 1829.55,
+    "trades": 25,
+    "wins": 13,
     "losses": 12,
-    "win_rate": 50.0,
-    "profit_factor": 1.5,
-    "avg_win": 365.59,
+    "win_rate": 52.0,
+    "profit_factor": 1.63,
+    "avg_win": 365.69,
     "avg_loss": -243.71,
     "best": 372.57,
     "worst": -259.2,
@@ -4891,8 +4891,8 @@
     "dd_now": 0.0,
     "loss_streak_now": 0,
     "loss_streak_max": 4,
-    "open_pl": 336.2,
-    "open_count": 1,
+    "open_pl": 0,
+    "open_count": 0,
     "first_trade": "2026-11-16"
    },
    "monthly": [
@@ -4904,9 +4904,9 @@
     },
     {
      "month": "2026-12",
-     "pl": 1830.35,
-     "trades": 15,
-     "wins": 9
+     "pl": 2197.3,
+     "trades": 16,
+     "wins": 10
     }
    ],
    "curve": [
@@ -5053,9 +5053,23 @@
      "date": "2026-12-28",
      "pl": 366.04,
      "cum": 1462.6
+    },
+    {
+     "i": 25,
+     "date": "2026-12-30",
+     "pl": 366.95,
+     "cum": 1829.55
     }
    ],
    "trades": [
+    {
+     "ticket": 259567349,
+     "symbol": "EURUSDp",
+     "dir": "SHORT",
+     "opened": "2026-12-24 07:05",
+     "closed": "2026-12-30 13:05",
+     "pl": 366.95
+    },
     {
      "ticket": 257526334,
      "symbol": "USDJPYp",
@@ -5249,15 +5263,7 @@
      "pl": -244.48
     }
    ],
-   "open_trades": [
-    {
-     "ticket": 259567349,
-     "symbol": "EURUSDp",
-     "dir": "SHORT",
-     "opened": "2026-12-24 07:05",
-     "pl": 336.2
-    }
-   ]
+   "open_trades": []
   }
  ]
 }
