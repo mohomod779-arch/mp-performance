@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T19:14:00Z",
- "content_hash": "b380cee064571f8fbad19158522a282c1b9c13d69f2d8c74a79976579374e853",
+ "generated_at": "2026-12-30T19:44:00Z",
+ "content_hash": "a45745d8ee9ccc4aa79d04657faf883cc34ed84526734bdd5a3e7fad6297b2fe",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -2125,22 +2125,22 @@
    "market": "XAUUSD / NAS100 / FX",
    "desc": "مناطق دعم ومقاومة جديدة على فريم 15 دقيقة",
    "stats": {
-    "net_pl": -235.19,
-    "trades": 71,
+    "net_pl": -436.16,
+    "trades": 72,
     "wins": 25,
-    "losses": 46,
-    "win_rate": 35.2,
-    "profit_factor": 0.98,
+    "losses": 47,
+    "win_rate": 34.7,
+    "profit_factor": 0.96,
     "avg_win": 469.9,
-    "avg_loss": -260.49,
+    "avg_loss": -259.22,
     "best": 1631.84,
     "worst": -577.5,
-    "max_dd": 4938.72,
-    "dd_now": 4938.72,
-    "loss_streak_now": 5,
+    "max_dd": 5139.69,
+    "dd_now": 5139.69,
+    "loss_streak_now": 6,
     "loss_streak_max": 7,
-    "open_pl": 150.25,
-    "open_count": 2,
+    "open_pl": 139.08,
+    "open_count": 1,
     "first_trade": "2026-09-24"
    },
    "monthly": [
@@ -2164,8 +2164,8 @@
     },
     {
      "month": "2026-12",
-     "pl": -2136.25,
-     "trades": 20,
+     "pl": -2337.22,
+     "trades": 21,
      "wins": 5
     }
    ],
@@ -2595,9 +2595,23 @@
      "date": "2026-12-30",
      "pl": -523.25,
      "cum": -235.19
+    },
+    {
+     "i": 72,
+     "date": "2026-12-30",
+     "pl": -200.97,
+     "cum": -436.16
     }
    ],
    "trades": [
+    {
+     "ticket": 261476221,
+     "symbol": "NAS100",
+     "dir": "LONG",
+     "opened": "2026-12-30 19:05",
+     "closed": "2026-12-30 19:20",
+     "pl": -200.97
+    },
     {
      "ticket": 261368805,
      "symbol": "NAS100",
@@ -3173,14 +3187,7 @@
      "symbol": "USDJPYp",
      "dir": "SHORT",
      "opened": "2026-12-30 17:05",
-     "pl": 153.73
-    },
-    {
-     "ticket": 261476221,
-     "symbol": "NAS100",
-     "dir": "LONG",
-     "opened": "2026-12-30 19:05",
-     "pl": -3.48
+     "pl": 139.08
     }
    ]
   },
