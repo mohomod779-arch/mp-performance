@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T14:44:00Z",
- "content_hash": "b966785dc87c1f85796dc727c8bd8df6ecda9379df24763dae7bad4e6a2c0849",
+ "generated_at": "2026-12-31T15:14:00Z",
+ "content_hash": "bc1f8ec9b1feda7bab7a219b31c1b39632208f83f5d0e79f55eb3175ed8b77ea",
  "account": "927302",
  "source": "broker-verified deals, BlackBull MT5 demo",
  "tz": "UTC",
@@ -2181,8 +2181,8 @@
     "dd_now": 5503.22,
     "loss_streak_now": 7,
     "loss_streak_max": 7,
-    "open_pl": 0,
-    "open_count": 0,
+    "open_pl": -26.88,
+    "open_count": 1,
     "first_trade": "2026-09-24"
    },
    "monthly": [
@@ -3237,7 +3237,15 @@
      "pl": 523.55
     }
    ],
-   "open_trades": []
+   "open_trades": [
+    {
+     "ticket": 261925119,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-12-31 15:05",
+     "pl": -26.88
+    }
+   ]
   },
   {
    "key": "I3",
@@ -3245,20 +3253,20 @@
    "market": "NAS100",
    "desc": "ناسداك، صفقات يومية قليلة",
    "stats": {
-    "net_pl": 3089.57,
-    "trades": 14,
+    "net_pl": 2782.36,
+    "trades": 15,
     "wins": 11,
-    "losses": 3,
-    "win_rate": 78.6,
-    "profit_factor": 5.81,
+    "losses": 4,
+    "win_rate": 73.3,
+    "profit_factor": 3.93,
     "avg_win": 339.31,
-    "avg_loss": -214.27,
+    "avg_loss": -237.5,
     "best": 514.8,
-    "worst": -266.8,
-    "max_dd": 266.8,
-    "dd_now": 266.8,
-    "loss_streak_now": 1,
-    "loss_streak_max": 1,
+    "worst": -307.21,
+    "max_dd": 574.01,
+    "dd_now": 574.01,
+    "loss_streak_now": 2,
+    "loss_streak_max": 2,
     "open_pl": 0,
     "open_count": 0,
     "first_trade": "2026-10-22"
@@ -3278,8 +3286,8 @@
     },
     {
      "month": "2026-12",
-     "pl": 210.17,
-     "trades": 4,
+     "pl": -97.04,
+     "trades": 5,
      "wins": 2
     }
    ],
@@ -3367,9 +3375,23 @@
      "date": "2026-12-22",
      "pl": -266.8,
      "cum": 3089.57
+    },
+    {
+     "i": 15,
+     "date": "2026-12-31",
+     "pl": -307.21,
+     "cum": 2782.36
     }
    ],
    "trades": [
+    {
+     "ticket": 261911392,
+     "symbol": "NAS100",
+     "dir": "SHORT",
+     "opened": "2026-12-31 14:45",
+     "closed": "2026-12-31 14:59",
+     "pl": -307.21
+    },
     {
      "ticket": 258923741,
      "symbol": "NAS100",
